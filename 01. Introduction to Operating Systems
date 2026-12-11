@@ -1,0 +1,54 @@
+What is an Operating System?
+An Operating System (OS) is system software that manages computer hardware and software resources and provides an interface between users and computer hardware.
+
+Examples:
+- Windows
+- Linux
+- macOS
+- Android
+- iOS
+Main Functions of an OS
+1. Process Management – Manages running programs.
+2. Memory Management – Allocates and manages RAM.
+3. File Management – Organizes files and directories.
+4. Device Management – Controls hardware devices.
+5. Security Management – Protects system resources.
+6. CPU Scheduling – Allocates CPU time to processes.
+7. User Management – Manages user accounts and permissions.
+How does an OS work?
+User
+
+Person using the computer
+
+Application Software
+
+Browser, VS Code, Media Player
+
+Operating System
+
+Windows / Linux
+
+Hardware
+
+CPU, RAM, SSD, Keyboard
+
+
+Practical Example
+When you open Google Chrome:
+1. You click the Chrome icon.
+2. The OS loads Chrome into RAM.
+3. The CPU executes its instructions.
+4. The OS manages its processes.
+5. The OS handles network and file access.
+6. Chrome displays the browser window.
+Important Terms
+Term	Meaning
+OS	Operating System
+CPU	Central Processing Unit
+RAM	Random Access Memory
+Kernel	Core component of OS
+Process	Program currently executing
+Thread	Smallest unit of CPU execution
+Booting	Starting a computer
+GUI	Graphical User Interface
+CLI	Command Line Interface
